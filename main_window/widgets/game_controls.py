@@ -195,24 +195,24 @@ class GameControls(QWidget):
         self.path_to_icons = os.getcwd()+"/main_window/images/"
 
         self.btn_start = QPushButton(icon=QIcon(self.path_to_icons+"start.svg"), text=" START", parent=self)
-        self.btn_start.setIconSize(QSize(40, 40))
-        self.btn_start.setFont(QFont('Arial', 15))
-        self.btn_start.setFixedSize(170, 60)
+        self.btn_start.setIconSize(QSize(20, 20))
+        self.btn_start.setFont(QFont('Arial', 12))
+        self.btn_start.setFixedSize(100, 40)
         self.btn_start.clicked.connect(self.gameStatus)
 
         self.btn_stop = QPushButton(icon=QIcon(self.path_to_icons+"halt.svg"), text=" STOP", parent=self)
-        self.btn_stop.setIconSize(QSize(40, 40))
-        self.btn_stop.setFont(QFont('Arial', 15))
-        self.btn_stop.setFixedSize(170, 60)
+        self.btn_stop.setIconSize(QSize(20, 20))
+        self.btn_stop.setFont(QFont('Arial', 12))
+        self.btn_stop.setFixedSize(100, 40)
         self.btn_stop.clicked.connect(self.gameStatus)
         
         self.btn_halt = None
         # Only the SSL category has the Halt game status
         if self.context.category == "SSL":
             self.btn_halt = QPushButton(icon=QIcon(self.path_to_icons+"reset.svg"), text=" HALT", parent=self)
-            self.btn_halt.setIconSize(QSize(40, 40))
+            self.btn_halt.setIconSize(QSize(20, 20))
             self.btn_halt.setFont(QFont('Arial', 15))
-            self.btn_halt.setFixedSize(170, 60)
+            self.btn_halt.setFixedSize(100, 40)
             self.btn_halt.clicked.connect(self.gameStatus)
 
         # Creating buttons to change color and side
@@ -222,15 +222,15 @@ class GameControls(QWidget):
         self.btn_change_color = QPushButton(
             icon=QIcon(self.path_to_icons+"blue.svg"), text="  Alternar Cor ", parent=self
         )
-        self.btn_change_color.setIconSize(QSize(40, 40))
-        self.btn_change_color.setFixedSize(190, 60)
+        self.btn_change_color.setIconSize(QSize(20, 20))
+        self.btn_change_color.setFixedSize(100, 40)
         self.btn_change_color.clicked.connect(self.change)
 
         self.btn_change_side = QPushButton(
             icon=QIcon(self.path_to_icons+"left.svg"), text=" Alternar Lado", parent=self
         )
-        self.btn_change_side.setIconSize(QSize(40, 40))
-        self.btn_change_side.setFixedSize(190, 60)
+        self.btn_change_side.setIconSize(QSize(20, 20))
+        self.btn_change_side.setFixedSize(100, 40)
         self.btn_change_side.clicked.connect(self.change)
 
         # Creating coach drop-down selection
@@ -279,7 +279,7 @@ class GameControls(QWidget):
 
         # Button to open parameter settings' window
         self.btn_params = QPushButton(text="Parâmetros", parent=self)
-        self.btn_params.setFixedSize(170, 60)
+        self.btn_params.setFixedSize(100, 40)
         self.btn_params.clicked.connect(self.toggle_params)
 
         # Adding buttons to layout

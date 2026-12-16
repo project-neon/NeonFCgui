@@ -21,7 +21,7 @@ from main_window.ssl_panel import SSLPanel
 from main_window.mini_panel import MiniPanel
 
 class MainWindow(QMainWindow):
-    def __init__(self, context: Match, s_width = 1200, s_height = 900):
+    def __init__(self, context: Match, s_width = 700, s_height = 600):
         # Create application's GUI
         super(MainWindow, self).__init__()
         self.setWindowTitle("Neon Soccer")
@@ -36,10 +36,10 @@ class MainWindow(QMainWindow):
         self.screen_width = s_width
         self.screen_height = s_height
 
-        self.window_width = 1000
+        self.window_width = 800
         self.window_height = 800
         self.setGeometry(100, 100, self.window_width, self.window_height)
-        self.setFont(QFont('Arial', 15))
+        self.setFont(QFont('Arial', 12))
 
         self.category = None # "MINI" or "SSL"
         self.category_widget = None # MINI widget or SSL widget

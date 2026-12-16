@@ -1,15 +1,15 @@
 import math
 import typing
+
+from PyQt6.QtCore import Qt, QTimerEvent
 from PyQt6.QtWidgets import (
     QWidget,
     QVBoxLayout, QHBoxLayout, QGridLayout
 )
-# from PyQt6.QtGui import QFont, QPalette, QColor, QIcon
-from PyQt6.QtCore import Qt, QTimerEvent
 
 from entities import Match
-from main_window.widgets.field_view import FieldView
 from main_window.widgets import *
+
 
 class MiniPanel(QWidget):
 

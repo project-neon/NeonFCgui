@@ -16,11 +16,11 @@ class App(threading.Thread):
 
         self.app = QApplication(sys.argv)
 
-        screen_size = self.app.primaryScreen().size() # See QScreen class
-        screen_width = screen_size.width()
-        screen_height = screen_size.height()
+        # screen_size = self.app.primaryScreen().size() # See QScreen class
+        # screen_width = screen_size.width()
+        # screen_height = screen_size.height()
 
-        self.window = MainWindow(gui.match, screen_width, screen_height)
+        self.window = MainWindow(gui.match)
 
     def start(self):
         # Show application's GUI

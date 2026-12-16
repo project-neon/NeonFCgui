@@ -10,7 +10,6 @@ from api import Api, ApiRecv, InfoApi
 from app import App
 from entities import Match
 
-
 def get_config(config_file=None):
     if config_file:
         config = json.loads(open(config_file, 'r').read())
